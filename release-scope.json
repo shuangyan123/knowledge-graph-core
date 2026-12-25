@@ -1,0 +1,14 @@
+{
+  "format": "teachometry.kg.framework-release-scope.v1",
+  "framework_distribution_authorized": true,
+  "copyright_notice": "Copyright 2026 Teachometry",
+  "scope": "framework-code-and-new-synthetic-example-only",
+  "licenses": {
+    "project_code_schema_tests_configuration": "Apache-2.0",
+    "project_documentation_and_new_synthetic_examples": "CC-BY-4.0"
+  },
+  "real_graph_included": false,
+  "real_graph_formal_admission_authorized": false,
+  "real_graph_publication_authorized": false,
+  "third_party_implementations_included": false
+}

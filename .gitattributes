@@ -1,0 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Teachometry
+# SPDX-License-Identifier: Apache-2.0
+# Preserve release bytes independent of Git core.autocrlf.
+* -text

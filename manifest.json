@@ -1,0 +1,141 @@
+{
+  "format": "teachometry.kg.framework-release-inventory.v2",
+  "framework_distribution_authorized": true,
+  "real_graph_publication_authorized": false,
+  "real_graph_formal_admission_authorized": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "component": "project_configuration",
+      "license": "Apache-2.0",
+      "sha256": "0bf5b17a1950576884aa4d5bc1c5354550b411ca766b30c043370135eb9942e4",
+      "bytes": 148
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "component": "standard_license_text",
+      "license": "Apache-2.0-text"
+    },
+    {
+      "path": "LICENSE-SCOPE.md",
+      "sha256": "228a11c9af6f100bae83543f155d1784e5669248fd80874f2191ba6c330775ac",
+      "bytes": 2329,
+      "component": "project_documentation",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657,
+      "component": "standard_license_text",
+      "license": "CC-BY-4.0-text"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "cc72358c579291dd4fd68a4279c752624bc24122223ed69595b8aac7eda6a858",
+      "bytes": 1295,
+      "component": "project_documentation",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "bfa442df1e55901647599e5ad9d0a4bf71b697b2764f7fb80bb03e03cda1ab99",
+      "bytes": 7507,
+      "component": "project_documentation",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "check_preview.py",
+      "sha256": "a0513222aa9507e1340acd359f3d3936b1d385efe5ebe52785910d0410d9928f",
+      "bytes": 2670,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "constraints.txt",
+      "sha256": "4a10934355cfab3081b46cf668531f1e11277c7be7e778aeb1a2c01bf9e693c4",
+      "bytes": 195,
+      "component": "dependency_declaration",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "examples/case-specs.json",
+      "sha256": "af92ab631b0f2fa1736970fdfffb618c6052f1424d41fc3961168c2e6fe9cf0a",
+      "bytes": 5945,
+      "component": "synthetic_fixture",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "examples/synthetic.json",
+      "sha256": "f1946a0ca45b0dc0bfd9b8fa954f88de3085da1d6037ea75fde40cc541cd76b2",
+      "bytes": 55417,
+      "component": "synthetic_fixture",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "make_example.py",
+      "sha256": "d2ff680794befb34cb281c284063d102b97d0684db2ffaec8512c3127a4f73cf",
+      "bytes": 6419,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "make_schema.py",
+      "sha256": "dabe7654ecbfdf90dd8a8082cfa66a3fc9f8a50452cf3d4107977ada852816fd",
+      "bytes": 2069,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "release-scope.json",
+      "sha256": "e024aace498ec73bfd68656686ddcd242543d57124c942b3b36c2a4e4d4e2dce",
+      "bytes": 545,
+      "component": "project_configuration",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "756cc9e506ae4ee1a6f6c0507088b5cfc0dc8ba350fb2d2d46f1ffa72033adb6",
+      "bytes": 19,
+      "component": "dependency_declaration",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "schema/teachometry-kg-five-subject-preview.schema.json",
+      "sha256": "2776869666afb52e813d8d866e726ed97914d238841b7a284d25015d510fd78b",
+      "bytes": 35524,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "schema/teachometry-kg.schema.json",
+      "sha256": "40799f71dfe9ce12011baca51ca571791687a4649eedb56d76fbb842b7e3b753",
+      "bytes": 35295,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "tests/test_candidate.py",
+      "sha256": "2ad3458cc4ae4071c55b9b70459d852a7d63708242eb68d2ca3f7d1ade8abd4f",
+      "bytes": 15576,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "validate.py",
+      "sha256": "947085e612fbd00ebc0b5ec3f0e8ddb6ddbb3e7ebb0560470b20b319eee979d0",
+      "bytes": 15563,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "verify_package.py",
+      "sha256": "7769b0a018cae6d12e8f39c3a8080bc3c7152d0763100bd903fa59b8b82ee6bf",
+      "bytes": 8246,
+      "component": "project_source",
+      "license": "Apache-2.0"
+    }
+  ]
+}

@@ -1,0 +1,1907 @@
+{
+  "contract_version": "0.3.1-preview.1",
+  "dataset_id": "PUBDEMO.DATA.FIVE.CASES",
+  "revision": "PUBDEMO.REVISION.FIVE.1",
+  "purpose": "synthetic_demo",
+  "legacy_source_ids": [],
+  "sources": [
+    {
+      "id": "PUBDEMO.SRC.AUTHORED.FIVE",
+      "kind": "synthetic_example",
+      "title": "Five invented teaching tasks prepared solely for this preview",
+      "version": "1",
+      "url": null,
+      "artifact": null,
+      "sha256": null,
+      "rights": {
+        "status": "unknown",
+        "license_id": null,
+        "basis": null
+      },
+      "synthetic": true
+    }
+  ],
+  "domains": [
+    {
+      "id": "PUBDEMO.D.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.D.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Distance on a number line (fictional unit)",
+        "zh-CN": "数轴距离（虚构单元）"
+      },
+      "subject_tags": [
+        "mathematics"
+      ],
+      "stage_hint": null,
+      "display": {
+        "color": null
+      }
+    },
+    {
+      "id": "PUBDEMO.D.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.D.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Resultant force along a line (fictional unit)",
+        "zh-CN": "同一直线合力（虚构单元）"
+      },
+      "subject_tags": [
+        "physics"
+      ],
+      "stage_hint": null,
+      "display": {
+        "color": null
+      }
+    },
+    {
+      "id": "PUBDEMO.D.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.D.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Atom count in molecular notation (fictional unit)",
+        "zh-CN": "分子式中的原子计数（虚构单元）"
+      },
+      "subject_tags": [
+        "chemistry"
+      ],
+      "stage_hint": null,
+      "display": {
+        "color": null
+      }
+    },
+    {
+      "id": "PUBDEMO.D.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.D.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "A simplified binary cell-division model (fictional unit)",
+        "zh-CN": "简化二分细胞模型（虚构单元）"
+      },
+      "subject_tags": [
+        "biology"
+      ],
+      "stage_hint": null,
+      "display": {
+        "color": null
+      }
+    },
+    {
+      "id": "PUBDEMO.D.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.D.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Distance from a written map scale (fictional unit)",
+        "zh-CN": "地图文字比例尺距离（虚构单元）"
+      },
+      "subject_tags": [
+        "geography"
+      ],
+      "stage_hint": null,
+      "display": {
+        "color": null
+      }
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "PUBDEMO.K.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.K.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "domain_id": "PUBDEMO.D.MATH",
+      "labels": {
+        "en": "Distance on a number line",
+        "zh-CN": "数轴距离"
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": "For two coordinates a and b, distance is the absolute value of their difference."
+      },
+      "knowledge_class": "concept",
+      "stage_hint": null,
+      "granularity": "knowledge_unit",
+      "subject_tags": [
+        "mathematics"
+      ]
+    },
+    {
+      "id": "PUBDEMO.K.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.K.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "domain_id": "PUBDEMO.D.PHYS",
+      "labels": {
+        "en": "Resultant force along a line",
+        "zh-CN": "同一直线合力"
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": "For collinear forces, choose a positive direction and add signed force components."
+      },
+      "knowledge_class": "concept",
+      "stage_hint": null,
+      "granularity": "knowledge_unit",
+      "subject_tags": [
+        "physics"
+      ]
+    },
+    {
+      "id": "PUBDEMO.K.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.K.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "domain_id": "PUBDEMO.D.CHEM",
+      "labels": {
+        "en": "Atom count in molecular notation",
+        "zh-CN": "分子式中的原子计数"
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": "A formula's element subscript gives the number of atoms of that element in one molecule; a molecule count scales the total."
+      },
+      "knowledge_class": "concept",
+      "stage_hint": null,
+      "granularity": "knowledge_unit",
+      "subject_tags": [
+        "chemistry"
+      ]
+    },
+    {
+      "id": "PUBDEMO.K.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.K.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "domain_id": "PUBDEMO.D.BIO",
+      "labels": {
+        "en": "A simplified binary cell-division model",
+        "zh-CN": "简化二分细胞模型"
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": "In this idealized count model each initial cell divides exactly once into two daughter cells and no cell is lost."
+      },
+      "knowledge_class": "concept",
+      "stage_hint": null,
+      "granularity": "knowledge_unit",
+      "subject_tags": [
+        "biology"
+      ]
+    },
+    {
+      "id": "PUBDEMO.K.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.K.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "domain_id": "PUBDEMO.D.GEO",
+      "labels": {
+        "en": "Distance from a written map scale",
+        "zh-CN": "地图文字比例尺距离"
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": "On a fictional map with a uniform written scale, multiply a measured map distance by the represented distance per unit of map length."
+      },
+      "knowledge_class": "concept",
+      "stage_hint": null,
+      "granularity": "knowledge_unit",
+      "subject_tags": [
+        "geography"
+      ]
+    },
+    {
+      "id": "PUBDEMO.K.MATH.POSITION",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.K.MATH.POSITION",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "domain_id": "PUBDEMO.D.MATH",
+      "labels": {
+        "en": "Number-line position",
+        "zh-CN": "数轴位置"
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": "A marked point can be assigned a coordinate relative to a chosen origin."
+      },
+      "knowledge_class": "concept",
+      "stage_hint": null,
+      "granularity": "knowledge_unit",
+      "subject_tags": [
+        "mathematics"
+      ]
+    }
+  ],
+  "competencies": [
+    {
+      "id": "PUBDEMO.C.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.C.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Read a number line and distinguish distance from adding magnitudes."
+      },
+      "description": {
+        "en": "Read a number line and distinguish distance from adding magnitudes."
+      },
+      "task_scope": "Invented mini-unit: mathematics",
+      "observable_criteria": [
+        "Subtract positions before taking the absolute value."
+      ],
+      "conditions": [
+        "Only the stipulated fictional task conditions apply."
+      ],
+      "demand": [
+        "compute",
+        "explain"
+      ],
+      "stage_hint": null
+    },
+    {
+      "id": "PUBDEMO.C.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.C.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Compare two horizontal force directions and determine their resultant."
+      },
+      "description": {
+        "en": "Compare two horizontal force directions and determine their resultant."
+      },
+      "task_scope": "Invented mini-unit: physics",
+      "observable_criteria": [
+        "Account for directions when combining forces."
+      ],
+      "conditions": [
+        "Only the stipulated fictional task conditions apply."
+      ],
+      "demand": [
+        "compute",
+        "explain"
+      ],
+      "stage_hint": null
+    },
+    {
+      "id": "PUBDEMO.C.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.C.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Interpret an invented particle diagram and count one selected element."
+      },
+      "description": {
+        "en": "Interpret an invented particle diagram and count one selected element."
+      },
+      "task_scope": "Invented mini-unit: chemistry",
+      "observable_criteria": [
+        "Use the selected element's subscript, not the number of distinct elements."
+      ],
+      "conditions": [
+        "Only the stipulated fictional task conditions apply."
+      ],
+      "demand": [
+        "compute",
+        "explain"
+      ],
+      "stage_hint": null
+    },
+    {
+      "id": "PUBDEMO.C.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.C.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Describe what a single division does to the count in the stipulated model."
+      },
+      "description": {
+        "en": "Describe what a single division does to the count in the stipulated model."
+      },
+      "task_scope": "Invented mini-unit: biology",
+      "observable_criteria": [
+        "Use the stated per-cell replacement rule rather than generalizing to real growth."
+      ],
+      "conditions": [
+        "Only the stipulated fictional task conditions apply."
+      ],
+      "demand": [
+        "compute",
+        "explain"
+      ],
+      "stage_hint": null
+    },
+    {
+      "id": "PUBDEMO.C.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.C.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Translate a measured straight line on an invented map into represented distance."
+      },
+      "description": {
+        "en": "Translate a measured straight line on an invented map into represented distance."
+      },
+      "task_scope": "Invented mini-unit: geography",
+      "observable_criteria": [
+        "Use the multiplicative scale factor, retaining units."
+      ],
+      "conditions": [
+        "Only the stipulated fictional task conditions apply."
+      ],
+      "demand": [
+        "compute",
+        "explain"
+      ],
+      "stage_hint": null
+    },
+    {
+      "id": "PUBDEMO.C.MATH.POSITION",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.C.MATH.POSITION",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Read a coordinate"
+      },
+      "description": {
+        "en": "Locate or read a marked coordinate in the invented number-line task."
+      },
+      "task_scope": "Invented mini-unit: mathematics",
+      "observable_criteria": [
+        "Use the origin and signed markings."
+      ],
+      "conditions": [],
+      "demand": [
+        "identify"
+      ],
+      "stage_hint": null
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "PUBDEMO.M.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.M.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Possible unsupported shortcut: mathematics"
+      },
+      "hypothesis": "The learner may add magnitudes even when both positions lie on the same side of zero.",
+      "observable_signals": [
+        "I always add the absolute values of the two coordinates, no matter where they lie."
+      ],
+      "alternative_explanations": [
+        "May have remembered a special case for opposite signs."
+      ],
+      "disambiguation": [
+        "On the same toy number line, compare coordinates 2 and 5. Explain the distance."
+      ]
+    },
+    {
+      "id": "PUBDEMO.M.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.M.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Possible unsupported shortcut: physics"
+      },
+      "hypothesis": "The learner may treat subtraction as independent of force direction.",
+      "observable_signals": [
+        "Two forces must always be subtracted, irrespective of whether their directions agree."
+      ],
+      "alternative_explanations": [
+        "May have assumed the problem specifies opposing forces and overgeneralized."
+      ],
+      "disambiguation": [
+        "Now give the invented cart two 3 N forces pointing east; explain the resultant."
+      ]
+    },
+    {
+      "id": "PUBDEMO.M.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.M.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Possible unsupported shortcut: chemistry"
+      },
+      "hypothesis": "The learner may substitute the number of distinct elements for the subscript of the selected element.",
+      "observable_signals": [
+        "There are two different elements listed, so I always multiply the molecule count by the number of different elements."
+      ],
+      "alternative_explanations": [
+        "May be using a visual shortcut or may not have read the subscript."
+      ],
+      "disambiguation": [
+        "An invented diagram contains three NH₃ molecules. Count the hydrogen atoms and explain."
+      ]
+    },
+    {
+      "id": "PUBDEMO.M.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.M.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Possible unsupported shortcut: biology"
+      },
+      "hypothesis": "The learner may treat a multiplicative cell-count change as a fixed additive change.",
+      "observable_signals": [
+        "Whenever cells divide once, I add exactly two cells to the starting count, whatever that count is."
+      ],
+      "alternative_explanations": [
+        "May have misunderstood the simplified assumptions or the term daughter cell."
+      ],
+      "disambiguation": [
+        "Under the same fictional assumptions, start with three cells. Explain the resulting count."
+      ]
+    },
+    {
+      "id": "PUBDEMO.M.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.M.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "labels": {
+        "en": "Possible unsupported shortcut: geography"
+      },
+      "hypothesis": "The learner may use a fixed additive shortcut for a proportional scale.",
+      "observable_signals": [
+        "I always add three to the measured centimeter value to get kilometers for this scale."
+      ],
+      "alternative_explanations": [
+        "May have omitted the unit conversion or mistaken the scale label."
+      ],
+      "disambiguation": [
+        "With the same fictional written scale, a different straight segment measures 4 cm. Explain its represented distance."
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "PUBDEMO.R.MATH.DOMAIN",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.MATH.DOMAIN",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.K.MATH",
+      "target": "PUBDEMO.D.MATH",
+      "relation_type": "part_of",
+      "rationale": "Primary classification in the invented domain.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.MATH.USES",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.MATH.USES",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.C.MATH",
+      "target": "PUBDEMO.K.MATH",
+      "relation_type": "uses_knowledge",
+      "rationale": "The invented task uses this concept.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.MATH.HYPOTHESIS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.MATH.HYPOTHESIS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.M.MATH",
+      "target": "PUBDEMO.C.MATH",
+      "relation_type": "misconception_about",
+      "rationale": "Candidate hypothesis only; not a diagnosis.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.PHYS.DOMAIN",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.PHYS.DOMAIN",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.K.PHYS",
+      "target": "PUBDEMO.D.PHYS",
+      "relation_type": "part_of",
+      "rationale": "Primary classification in the invented domain.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.PHYS.USES",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.PHYS.USES",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.C.PHYS",
+      "target": "PUBDEMO.K.PHYS",
+      "relation_type": "uses_knowledge",
+      "rationale": "The invented task uses this concept.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.PHYS.HYPOTHESIS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.PHYS.HYPOTHESIS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.M.PHYS",
+      "target": "PUBDEMO.C.PHYS",
+      "relation_type": "misconception_about",
+      "rationale": "Candidate hypothesis only; not a diagnosis.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.CHEM.DOMAIN",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.CHEM.DOMAIN",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.K.CHEM",
+      "target": "PUBDEMO.D.CHEM",
+      "relation_type": "part_of",
+      "rationale": "Primary classification in the invented domain.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.CHEM.USES",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.CHEM.USES",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.C.CHEM",
+      "target": "PUBDEMO.K.CHEM",
+      "relation_type": "uses_knowledge",
+      "rationale": "The invented task uses this concept.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.CHEM.HYPOTHESIS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.CHEM.HYPOTHESIS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.M.CHEM",
+      "target": "PUBDEMO.C.CHEM",
+      "relation_type": "misconception_about",
+      "rationale": "Candidate hypothesis only; not a diagnosis.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.BIO.DOMAIN",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.BIO.DOMAIN",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.K.BIO",
+      "target": "PUBDEMO.D.BIO",
+      "relation_type": "part_of",
+      "rationale": "Primary classification in the invented domain.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.BIO.USES",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.BIO.USES",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.C.BIO",
+      "target": "PUBDEMO.K.BIO",
+      "relation_type": "uses_knowledge",
+      "rationale": "The invented task uses this concept.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.BIO.HYPOTHESIS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.BIO.HYPOTHESIS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.M.BIO",
+      "target": "PUBDEMO.C.BIO",
+      "relation_type": "misconception_about",
+      "rationale": "Candidate hypothesis only; not a diagnosis.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.GEO.DOMAIN",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.GEO.DOMAIN",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.K.GEO",
+      "target": "PUBDEMO.D.GEO",
+      "relation_type": "part_of",
+      "rationale": "Primary classification in the invented domain.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.GEO.USES",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.GEO.USES",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.C.GEO",
+      "target": "PUBDEMO.K.GEO",
+      "relation_type": "uses_knowledge",
+      "rationale": "The invented task uses this concept.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.GEO.HYPOTHESIS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.GEO.HYPOTHESIS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.M.GEO",
+      "target": "PUBDEMO.C.GEO",
+      "relation_type": "misconception_about",
+      "rationale": "Candidate hypothesis only; not a diagnosis.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.MATH.POSITION.DOMAIN",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.MATH.POSITION.DOMAIN",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.K.MATH.POSITION",
+      "target": "PUBDEMO.D.MATH",
+      "relation_type": "part_of",
+      "rationale": "Primary classification.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.MATH.POSITION.USES",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.MATH.POSITION.USES",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.C.MATH.POSITION",
+      "target": "PUBDEMO.K.MATH.POSITION",
+      "relation_type": "uses_knowledge",
+      "rationale": "Coordinate reading relies on position.",
+      "scope": null
+    },
+    {
+      "id": "PUBDEMO.R.MATH.POSITION.DISTANCE",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.R.MATH.POSITION.DISTANCE",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "source": "PUBDEMO.K.MATH.POSITION",
+      "target": "PUBDEMO.K.MATH",
+      "relation_type": "suggested_prerequisite",
+      "rationale": "One possible route, not an obligatory sequence.",
+      "scope": null
+    }
+  ],
+  "prerequisite_rules": [
+    {
+      "id": "PUBDEMO.P.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.P.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "target_competency": "PUBDEMO.C.MATH",
+      "alternatives": [
+        {
+          "all_of": [
+            "PUBDEMO.C.MATH.POSITION"
+          ]
+        }
+      ],
+      "task_scope": "Invented mini-unit: mathematics",
+      "rationale": "Shows a candidate route, not a required path."
+    }
+  ],
+  "external_alignments": [],
+  "curricula": [
+    {
+      "id": "PUBDEMO.F.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.F.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "framework_kind": "synthetic",
+      "jurisdiction": "Fictional learning setting",
+      "authority": "Invented classroom",
+      "framework_id": "Invented mathematics mini-unit",
+      "version": "1",
+      "subject": "mathematics",
+      "effective_year": 2026,
+      "title": "Fictional exercise framework — mathematics"
+    },
+    {
+      "id": "PUBDEMO.F.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.F.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "framework_kind": "synthetic",
+      "jurisdiction": "Fictional learning setting",
+      "authority": "Invented classroom",
+      "framework_id": "Invented physics mini-unit",
+      "version": "1",
+      "subject": "physics",
+      "effective_year": 2026,
+      "title": "Fictional exercise framework — physics"
+    },
+    {
+      "id": "PUBDEMO.F.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.F.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "framework_kind": "synthetic",
+      "jurisdiction": "Fictional learning setting",
+      "authority": "Invented classroom",
+      "framework_id": "Invented chemistry mini-unit",
+      "version": "1",
+      "subject": "chemistry",
+      "effective_year": 2026,
+      "title": "Fictional exercise framework — chemistry"
+    },
+    {
+      "id": "PUBDEMO.F.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.F.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "framework_kind": "synthetic",
+      "jurisdiction": "Fictional learning setting",
+      "authority": "Invented classroom",
+      "framework_id": "Invented biology mini-unit",
+      "version": "1",
+      "subject": "biology",
+      "effective_year": 2026,
+      "title": "Fictional exercise framework — biology"
+    },
+    {
+      "id": "PUBDEMO.F.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.F.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "framework_kind": "synthetic",
+      "jurisdiction": "Fictional learning setting",
+      "authority": "Invented classroom",
+      "framework_id": "Invented geography mini-unit",
+      "version": "1",
+      "subject": "geography",
+      "effective_year": 2026,
+      "title": "Fictional exercise framework — geography"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "PUBDEMO.Q.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.Q.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "curriculum_id": "PUBDEMO.F.MATH",
+      "requirement_id": "Invented-MATH-item-1",
+      "source_kind": "synthetic_example",
+      "text": "Read a number line and distinguish distance from adding magnitudes.",
+      "locator": "PUBDEMO.Q.MATH",
+      "conditions": [
+        "Artificial exercise, not an official curriculum or exam."
+      ]
+    },
+    {
+      "id": "PUBDEMO.Q.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.Q.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "curriculum_id": "PUBDEMO.F.PHYS",
+      "requirement_id": "Invented-PHYS-item-1",
+      "source_kind": "synthetic_example",
+      "text": "Compare two horizontal force directions and determine their resultant.",
+      "locator": "PUBDEMO.Q.PHYS",
+      "conditions": [
+        "Artificial exercise, not an official curriculum or exam."
+      ]
+    },
+    {
+      "id": "PUBDEMO.Q.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.Q.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "curriculum_id": "PUBDEMO.F.CHEM",
+      "requirement_id": "Invented-CHEM-item-1",
+      "source_kind": "synthetic_example",
+      "text": "Interpret an invented particle diagram and count one selected element.",
+      "locator": "PUBDEMO.Q.CHEM",
+      "conditions": [
+        "Artificial exercise, not an official curriculum or exam."
+      ]
+    },
+    {
+      "id": "PUBDEMO.Q.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.Q.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "curriculum_id": "PUBDEMO.F.BIO",
+      "requirement_id": "Invented-BIO-item-1",
+      "source_kind": "synthetic_example",
+      "text": "Describe what a single division does to the count in the stipulated model.",
+      "locator": "PUBDEMO.Q.BIO",
+      "conditions": [
+        "Artificial exercise, not an official curriculum or exam."
+      ]
+    },
+    {
+      "id": "PUBDEMO.Q.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.Q.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "curriculum_id": "PUBDEMO.F.GEO",
+      "requirement_id": "Invented-GEO-item-1",
+      "source_kind": "synthetic_example",
+      "text": "Translate a measured straight line on an invented map into represented distance.",
+      "locator": "PUBDEMO.Q.GEO",
+      "conditions": [
+        "Artificial exercise, not an official curriculum or exam."
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "id": "PUBDEMO.MAP.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.MAP.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "requirement_id": "PUBDEMO.Q.MATH",
+      "target_id": "PUBDEMO.C.MATH",
+      "scope_relation": "partial",
+      "rationale": "Illustrates one candidate mapping; not coverage evidence.",
+      "demand": {
+        "values": [
+          "compute",
+          "explain"
+        ],
+        "review": {
+          "status": "candidate",
+          "reviewer": null,
+          "date": null,
+          "note": null
+        },
+        "evidence": [
+          {
+            "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+            "locator": "PUBDEMO.MAP.MATH/demand",
+            "role": "origin"
+          }
+        ],
+        "status": "proposed"
+      },
+      "graph_revision": "PUBDEMO.REVISION.FIVE.1"
+    },
+    {
+      "id": "PUBDEMO.MAP.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.MAP.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "requirement_id": "PUBDEMO.Q.PHYS",
+      "target_id": "PUBDEMO.C.PHYS",
+      "scope_relation": "partial",
+      "rationale": "Illustrates one candidate mapping; not coverage evidence.",
+      "demand": {
+        "values": [
+          "compute",
+          "explain"
+        ],
+        "review": {
+          "status": "candidate",
+          "reviewer": null,
+          "date": null,
+          "note": null
+        },
+        "evidence": [
+          {
+            "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+            "locator": "PUBDEMO.MAP.PHYS/demand",
+            "role": "origin"
+          }
+        ],
+        "status": "proposed"
+      },
+      "graph_revision": "PUBDEMO.REVISION.FIVE.1"
+    },
+    {
+      "id": "PUBDEMO.MAP.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.MAP.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "requirement_id": "PUBDEMO.Q.CHEM",
+      "target_id": "PUBDEMO.C.CHEM",
+      "scope_relation": "partial",
+      "rationale": "Illustrates one candidate mapping; not coverage evidence.",
+      "demand": {
+        "values": [
+          "compute",
+          "explain"
+        ],
+        "review": {
+          "status": "candidate",
+          "reviewer": null,
+          "date": null,
+          "note": null
+        },
+        "evidence": [
+          {
+            "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+            "locator": "PUBDEMO.MAP.CHEM/demand",
+            "role": "origin"
+          }
+        ],
+        "status": "proposed"
+      },
+      "graph_revision": "PUBDEMO.REVISION.FIVE.1"
+    },
+    {
+      "id": "PUBDEMO.MAP.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.MAP.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "requirement_id": "PUBDEMO.Q.BIO",
+      "target_id": "PUBDEMO.C.BIO",
+      "scope_relation": "partial",
+      "rationale": "Illustrates one candidate mapping; not coverage evidence.",
+      "demand": {
+        "values": [
+          "compute",
+          "explain"
+        ],
+        "review": {
+          "status": "candidate",
+          "reviewer": null,
+          "date": null,
+          "note": null
+        },
+        "evidence": [
+          {
+            "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+            "locator": "PUBDEMO.MAP.BIO/demand",
+            "role": "origin"
+          }
+        ],
+        "status": "proposed"
+      },
+      "graph_revision": "PUBDEMO.REVISION.FIVE.1"
+    },
+    {
+      "id": "PUBDEMO.MAP.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.MAP.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "requirement_id": "PUBDEMO.Q.GEO",
+      "target_id": "PUBDEMO.C.GEO",
+      "scope_relation": "partial",
+      "rationale": "Illustrates one candidate mapping; not coverage evidence.",
+      "demand": {
+        "values": [
+          "compute",
+          "explain"
+        ],
+        "review": {
+          "status": "candidate",
+          "reviewer": null,
+          "date": null,
+          "note": null
+        },
+        "evidence": [
+          {
+            "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+            "locator": "PUBDEMO.MAP.GEO/demand",
+            "role": "origin"
+          }
+        ],
+        "status": "proposed"
+      },
+      "graph_revision": "PUBDEMO.REVISION.FIVE.1"
+    }
+  ],
+  "diagnostic_cases": [
+    {
+      "id": "PUBDEMO.X.MATH",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.X.MATH",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "competency_id": "PUBDEMO.C.MATH",
+      "misconception_ids": [
+        "PUBDEMO.M.MATH"
+      ],
+      "prompt": "A toy number line has marked points at −3 and +3. How far apart are they? Explain.",
+      "expected_answer": "6 units",
+      "contrast_cases": [
+        {
+          "student_answer": "6 units",
+          "observed_reasoning": "The distance is the absolute difference: |3 − (−3)| = 6.",
+          "answer_correctness": "correct",
+          "reasoning_state": "supported",
+          "interpretation": "Stated reasoning supports this answer in the invented task; not evidence of long-term mastery.",
+          "follow_up": "On the same toy number line, compare coordinates 2 and 5. Explain the distance."
+        },
+        {
+          "student_answer": "6 units",
+          "observed_reasoning": "I always add the absolute values of the two coordinates, no matter where they lie.",
+          "answer_correctness": "correct",
+          "reasoning_state": "contradicted",
+          "interpretation": "Numerical agreement is compatible with an incorrect general rule; ask a follow-up.",
+          "follow_up": "On the same toy number line, compare coordinates 2 and 5. Explain the distance."
+        },
+        {
+          "student_answer": "6 units",
+          "observed_reasoning": null,
+          "answer_correctness": "correct",
+          "reasoning_state": "not_shown",
+          "interpretation": "Method is not shown; do not infer comprehension.",
+          "follow_up": "On the same toy number line, compare coordinates 2 and 5. Explain the distance."
+        },
+        {
+          "student_answer": "3 units",
+          "observed_reasoning": "I used only the right-hand coordinate.",
+          "answer_correctness": "incorrect",
+          "reasoning_state": "contradicted",
+          "interpretation": "The stated method does not support the answer; explore the learner's reasoning.",
+          "follow_up": "On the same toy number line, compare coordinates 2 and 5. Explain the distance."
+        }
+      ],
+      "use_limit": "illustrative_only"
+    },
+    {
+      "id": "PUBDEMO.X.PHYS",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.X.PHYS",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "competency_id": "PUBDEMO.C.PHYS",
+      "misconception_ids": [
+        "PUBDEMO.M.PHYS"
+      ],
+      "prompt": "In an invented cart model, one horizontal force is 3 N east and another 3 N west. What is the horizontal resultant?",
+      "expected_answer": "0 N",
+      "contrast_cases": [
+        {
+          "student_answer": "0 N",
+          "observed_reasoning": "The two signed components are +3 N and −3 N, so they sum to zero.",
+          "answer_correctness": "correct",
+          "reasoning_state": "supported",
+          "interpretation": "Stated reasoning supports this answer in the invented task; not evidence of long-term mastery.",
+          "follow_up": "Now give the invented cart two 3 N forces pointing east; explain the resultant."
+        },
+        {
+          "student_answer": "0 N",
+          "observed_reasoning": "Two forces must always be subtracted, irrespective of whether their directions agree.",
+          "answer_correctness": "correct",
+          "reasoning_state": "contradicted",
+          "interpretation": "Numerical agreement is compatible with an incorrect general rule; ask a follow-up.",
+          "follow_up": "Now give the invented cart two 3 N forces pointing east; explain the resultant."
+        },
+        {
+          "student_answer": "0 N",
+          "observed_reasoning": null,
+          "answer_correctness": "correct",
+          "reasoning_state": "not_shown",
+          "interpretation": "Method is not shown; do not infer comprehension.",
+          "follow_up": "Now give the invented cart two 3 N forces pointing east; explain the resultant."
+        },
+        {
+          "student_answer": "6 N east",
+          "observed_reasoning": "I added magnitudes without using the west direction.",
+          "answer_correctness": "incorrect",
+          "reasoning_state": "contradicted",
+          "interpretation": "The stated method does not support the answer; explore the learner's reasoning.",
+          "follow_up": "Now give the invented cart two 3 N forces pointing east; explain the resultant."
+        }
+      ],
+      "use_limit": "illustrative_only"
+    },
+    {
+      "id": "PUBDEMO.X.CHEM",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.X.CHEM",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "competency_id": "PUBDEMO.C.CHEM",
+      "misconception_ids": [
+        "PUBDEMO.M.CHEM"
+      ],
+      "prompt": "An invented diagram contains three H₂O molecules. How many hydrogen atoms are represented? Explain.",
+      "expected_answer": "6 hydrogen atoms",
+      "contrast_cases": [
+        {
+          "student_answer": "6 hydrogen atoms",
+          "observed_reasoning": "Each molecule contains two hydrogen atoms, and there are three molecules, giving 3 × 2.",
+          "answer_correctness": "correct",
+          "reasoning_state": "supported",
+          "interpretation": "Stated reasoning supports this answer in the invented task; not evidence of long-term mastery.",
+          "follow_up": "An invented diagram contains three NH₃ molecules. Count the hydrogen atoms and explain."
+        },
+        {
+          "student_answer": "6 hydrogen atoms",
+          "observed_reasoning": "There are two different elements listed, so I always multiply the molecule count by the number of different elements.",
+          "answer_correctness": "correct",
+          "reasoning_state": "contradicted",
+          "interpretation": "Numerical agreement is compatible with an incorrect general rule; ask a follow-up.",
+          "follow_up": "An invented diagram contains three NH₃ molecules. Count the hydrogen atoms and explain."
+        },
+        {
+          "student_answer": "6 hydrogen atoms",
+          "observed_reasoning": null,
+          "answer_correctness": "correct",
+          "reasoning_state": "not_shown",
+          "interpretation": "Method is not shown; do not infer comprehension.",
+          "follow_up": "An invented diagram contains three NH₃ molecules. Count the hydrogen atoms and explain."
+        },
+        {
+          "student_answer": "3 hydrogen atoms",
+          "observed_reasoning": "I counted one hydrogen atom per molecule.",
+          "answer_correctness": "incorrect",
+          "reasoning_state": "contradicted",
+          "interpretation": "The stated method does not support the answer; explore the learner's reasoning.",
+          "follow_up": "An invented diagram contains three NH₃ molecules. Count the hydrogen atoms and explain."
+        }
+      ],
+      "use_limit": "illustrative_only"
+    },
+    {
+      "id": "PUBDEMO.X.BIO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.X.BIO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "competency_id": "PUBDEMO.C.BIO",
+      "misconception_ids": [
+        "PUBDEMO.M.BIO"
+      ],
+      "prompt": "In an invented model, two starting cells each divide once into exactly two daughter cells; none are lost. How many cells result?",
+      "expected_answer": "4 cells",
+      "contrast_cases": [
+        {
+          "student_answer": "4 cells",
+          "observed_reasoning": "Each initial cell is replaced by two daughters, giving 2 × 2 = 4.",
+          "answer_correctness": "correct",
+          "reasoning_state": "supported",
+          "interpretation": "Stated reasoning supports this answer in the invented task; not evidence of long-term mastery.",
+          "follow_up": "Under the same fictional assumptions, start with three cells. Explain the resulting count."
+        },
+        {
+          "student_answer": "4 cells",
+          "observed_reasoning": "Whenever cells divide once, I add exactly two cells to the starting count, whatever that count is.",
+          "answer_correctness": "correct",
+          "reasoning_state": "contradicted",
+          "interpretation": "Numerical agreement is compatible with an incorrect general rule; ask a follow-up.",
+          "follow_up": "Under the same fictional assumptions, start with three cells. Explain the resulting count."
+        },
+        {
+          "student_answer": "4 cells",
+          "observed_reasoning": null,
+          "answer_correctness": "correct",
+          "reasoning_state": "not_shown",
+          "interpretation": "Method is not shown; do not infer comprehension.",
+          "follow_up": "Under the same fictional assumptions, start with three cells. Explain the resulting count."
+        },
+        {
+          "student_answer": "2 cells",
+          "observed_reasoning": "I kept the starting count after the specified division.",
+          "answer_correctness": "incorrect",
+          "reasoning_state": "contradicted",
+          "interpretation": "The stated method does not support the answer; explore the learner's reasoning.",
+          "follow_up": "Under the same fictional assumptions, start with three cells. Explain the resulting count."
+        }
+      ],
+      "use_limit": "illustrative_only"
+    },
+    {
+      "id": "PUBDEMO.X.GEO",
+      "evidence": [
+        {
+          "source_id": "PUBDEMO.SRC.AUTHORED.FIVE",
+          "locator": "PUBDEMO.X.GEO",
+          "role": "origin"
+        }
+      ],
+      "review": {
+        "status": "candidate",
+        "reviewer": null,
+        "date": null,
+        "note": null
+      },
+      "synthetic": true,
+      "competency_id": "PUBDEMO.C.GEO",
+      "misconception_ids": [
+        "PUBDEMO.M.GEO"
+      ],
+      "prompt": "A fictional map has a written scale of 1 cm to 2 km. A straight segment measures 3 cm. What distance does it represent?",
+      "expected_answer": "6 km",
+      "contrast_cases": [
+        {
+          "student_answer": "6 km",
+          "observed_reasoning": "Three centimeters at 2 km per centimeter represent 3 × 2 = 6 km.",
+          "answer_correctness": "correct",
+          "reasoning_state": "supported",
+          "interpretation": "Stated reasoning supports this answer in the invented task; not evidence of long-term mastery.",
+          "follow_up": "With the same fictional written scale, a different straight segment measures 4 cm. Explain its represented distance."
+        },
+        {
+          "student_answer": "6 km",
+          "observed_reasoning": "I always add three to the measured centimeter value to get kilometers for this scale.",
+          "answer_correctness": "correct",
+          "reasoning_state": "contradicted",
+          "interpretation": "Numerical agreement is compatible with an incorrect general rule; ask a follow-up.",
+          "follow_up": "With the same fictional written scale, a different straight segment measures 4 cm. Explain its represented distance."
+        },
+        {
+          "student_answer": "6 km",
+          "observed_reasoning": null,
+          "answer_correctness": "correct",
+          "reasoning_state": "not_shown",
+          "interpretation": "Method is not shown; do not infer comprehension.",
+          "follow_up": "With the same fictional written scale, a different straight segment measures 4 cm. Explain its represented distance."
+        },
+        {
+          "student_answer": "3 km",
+          "observed_reasoning": "I copied the map length without applying the scale.",
+          "answer_correctness": "incorrect",
+          "reasoning_state": "contradicted",
+          "interpretation": "The stated method does not support the answer; explore the learner's reasoning.",
+          "follow_up": "With the same fictional written scale, a different straight segment measures 4 cm. Explain its represented distance."
+        }
+      ],
+      "use_limit": "illustrative_only"
+    }
+  ]
+}
